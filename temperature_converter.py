@@ -3,20 +3,14 @@ def celsius_to_fahrenheit(c):
     return(c*9/5)+32
 def celsius_to_kelvin(c):
     return c+273.15
-
 def fahrenheit_to_celsius(f):
     return (f - 32) * 5/9
-
 def fahrenheit_to_kelvin(f):
     return (f - 32) * 5/9 + 273.15
-
 def kelvin_to_celsius(k):
     return k - 273.15
-
 def kelvin_to_fahrenheit(k):
-    return (k - 273.15) * 9/5 + 32
-
-print("Temperature Converter")
+    return (k - 273.15) * 9/5 + 32("Temperature Converter")
 print("Available units: Celsius (C), Fahrenheit (F), Kelvin (K)")
 from_unit = input("Enter the unit you are converting from (C/F/K): ").upper()
 value = float(input("Enter the temperature value: "))
